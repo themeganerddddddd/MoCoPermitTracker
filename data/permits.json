@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T22:08:54.088435+00:00",
+  "last_updated": "2026-12-01T05:45:51.116045+00:00",
   "source_dataset": "i26v-w6bd",
   "record_count": 10736,
   "permits": [
@@ -2103,7 +2103,7 @@
       "buildingarea": "2,313 sf",
       "buildingarea_num": 2313.0,
       "worktype": "ALTER",
-      "description": "Customer Wants To Use ePlans,Fitness studio interior build out in a demised retail space. Work to include demolition, the installation of ceilings, partitions, doors, interior finishes, mechanical work, electrical work, and plumbing work for a fitness studio.. USE AND OCCUPANCY PERMIT INFORMATION - APPLICATION# 426459",
+      "description": "Customer Wants To Use ePlans,Fitness studio interior build out in a demised retail space. Work to include demolition, the installation of ceilings, partitions, doors, interior finishes, mechanical work, electrical work, and plumbing work for a fitness studio.. Associated permit applications for this project are as follows:Use and Occupancy Permit Application #: 426459, Electrical Permit Application #: 1177003.",
       "addeddate": "2026-08-12T11:08:31.000",
       "issueddate": "",
       "finaleddate": "",
@@ -4952,7 +4952,7 @@
     },
     {
       "location": "11325 SEVEN LOCKS RD\nPOTOMAC, MD 20854\n(39.04244, -77.15825)",
-      "status": "Issued",
+      "status": "Finaled",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$150,000",
       "declaredvaluation_num": 150000.0,
@@ -4962,10 +4962,10 @@
       "description": "Customer Wants To Use ePlans,Interior retail fit out in an existing building. Work includes new partitions, doors, light fixtures, relocation of mechanical devices, and minor electrical, fire alarm, and sprinkler work.",
       "addeddate": "2026-04-07T12:04:01.000",
       "issueddate": "2026-07-14T04:07:54.000",
-      "finaleddate": "",
+      "finaleddate": "2026-11-27T11:11:15.000",
       "addeddate_raw": "2026-04-07T12:04:01.000",
       "issueddate_raw": "2026-07-14T04:07:54.000",
-      "finaleddate_raw": ""
+      "finaleddate_raw": "2026-11-27T11:11:15.000"
     },
     {
       "location": "5454 WISCONSIN AVE\nCHEVY CHASE, MD 20815\n(38.96285, -77.08677)",
@@ -5632,7 +5632,7 @@
     },
     {
       "location": "4747 BETHESDA AVE\nBETHESDA, MD 20814\n(38.98099, -77.09426)",
-      "status": "Issued",
+      "status": "Finaled",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$490,728",
       "declaredvaluation_num": 490728.0,
@@ -5642,10 +5642,10 @@
       "description": "Customer Wants To Use ePlans Interior work only,SUITE # 1200 ***TO INCLUDE SYSTEMS FURNITURE***",
       "addeddate": "2026-03-09T12:03:40.000",
       "issueddate": "2026-04-16T07:04:14.000",
-      "finaleddate": "",
+      "finaleddate": "2026-11-27T09:11:36.000",
       "addeddate_raw": "2026-03-09T12:03:40.000",
       "issueddate_raw": "2026-04-16T07:04:14.000",
-      "finaleddate_raw": ""
+      "finaleddate_raw": "2026-11-27T09:11:36.000"
     },
     {
       "location": "1 INVENTA PL\nSILVER SPRING, MD 20910",
@@ -28445,7 +28445,7 @@
       "finaleddate_raw": "2023-06-20T04:06:16.000"
     },
     {
-      "location": "14125 SENECA RD\nGERMANTOWN, MD 20874\n(39.10186598, -77.293561966)",
+      "location": "14125 SENECA RD\nGERMANTOWN, MD 20874\n(39.10178, -77.29342)",
       "status": "Open",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$75",
@@ -28453,7 +28453,7 @@
       "buildingarea": "1,707 sf",
       "buildingarea_num": 1707.0,
       "worktype": "COMMERCIAL CHANGE OF USE",
-      "description": "Customer Wants To Use ePlans,1707 sq ft one story masonry wall with wood frame roof structure is existing and is used for auto repair. Minor modifications to structure at the rear of the building are needed for adequate roof support. This application is to document existing conditions to obtain a use and occupancy permit only.********** U/O #387311New 200A&nbsp;Electrical Service Disconnecting Means&nbsp;",
+      "description": "Customer Wants To Use ePlans,1707 sq ft one story masonry wall with wood frame roof structure is existing and is used for auto repair. Minor modifications to structure at the rear of the building are needed for adequate roof support. This application is to document existing conditions to obtain a use and occupancy permit only.********** U/O #387311 New 200A&nbsp;Electrical Service Disconnecting Means &nbsp;",
       "addeddate": "2023-03-15T03:03:07.000",
       "issueddate": "",
       "finaleddate": "",
