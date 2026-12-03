@@ -1,8 +1,25 @@
 {
-  "last_updated": "2026-12-02T13:06:09.988627+00:00",
+  "last_updated": "2026-12-03T17:16:48.380774+00:00",
   "source_dataset": "i26v-w6bd",
-  "record_count": 3976,
+  "record_count": 3977,
   "permits": [
+    {
+      "location": "",
+      "status": "Open",
+      "usecode": "BUSINESS BUILDING",
+      "declaredvaluation": "$40,000",
+      "declaredvaluation_num": 40000.0,
+      "buildingarea": "363 sf",
+      "buildingarea_num": 363.0,
+      "worktype": "ALTER",
+      "description": "Customer Wants To Use ePlans  Interior work only,THE SCOPE OF THE PROJECT IS THE RENOVATION TO AN EXISTING DOCTOR'S OFFICE SUITE TO CREATE TWO NEW EXAM ROOMS FROM AN EXISTING OPEN OFFICE AREA. A NEW CLOSET WILL ALSO BE CREATED. TOTAL AREA OF THE RENOVATIONS IS ABOUT 363 SF.",
+      "addeddate": "2026-12-02T07:12:54.000",
+      "issueddate": "",
+      "finaleddate": "",
+      "addeddate_raw": "2026-12-02T07:12:54.000",
+      "issueddate_raw": "",
+      "finaleddate_raw": ""
+    },
     {
       "location": "23231 STRINGTOWN RD\nCLARKSBURG, MD 20871\n(39.23809, -77.27648)",
       "status": "Open",
@@ -182,7 +199,7 @@
       "buildingarea": "1,256 sf",
       "buildingarea_num": 1256.0,
       "worktype": "ALTER",
-      "description": "Customer Wants To Use ePlans,Interior renovations to create a tasting room an existing distillery. The tasting room is A-2 accessory use. The distillery is H-3. The tasting room will be separated from the distillery by a 2 hour fire wall.",
+      "description": "Customer Wants To Use ePlans,Interior renovations to create a tasting room an existing distillery. The tasting room is A-2 accessory use. The distillery is H-3. The tasting room will be separated from the distillery by a 2 hour fire wall. ***Distilling alcoholic beverages up to 100,000 gallons per year.***",
       "addeddate": "2026-11-18T12:11:30.000",
       "issueddate": "",
       "finaleddate": "",
@@ -454,7 +471,7 @@
       "buildingarea": "11,568 sf",
       "buildingarea_num": 11568.0,
       "worktype": "ALTER",
-      "description": "Customer Wants To Use ePlans,New tenant Layout on the 1st Floor for New tenant candy company factory.  Work to include mechanical, electrical, plumbing and structural",
+      "description": "Customer Wants To Use ePlans,New tenant Layout on the 1st Floor for New tenant candy company factory. Work to include mechanical, electrical, plumbing and structural",
       "addeddate": "2026-11-06T06:11:24.000",
       "issueddate": "",
       "finaleddate": "",
@@ -940,7 +957,7 @@
     },
     {
       "location": "7315 WISCONSIN AVE\nCHEVY CHASE, MD 20815",
-      "status": "Open",
+      "status": "Issued",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$320,836",
       "declaredvaluation_num": 320836.0,
@@ -949,10 +966,10 @@
       "worktype": "ALTER",
       "description": "Customer Wants To Use ePlans Interior work only,Interior renovation of Suite 300W on the third floor of an office building. The footprint of the building will not be changed. The scope of work will include the alteration and reconfiguration of interior non-load bearing partitions, mechanical, electrical, plumbing, and fire suppression systems.",
       "addeddate": "2026-10-15T10:10:21.000",
-      "issueddate": "",
+      "issueddate": "2026-12-02T09:12:03.000",
       "finaleddate": "",
       "addeddate_raw": "2026-10-15T10:10:21.000",
-      "issueddate_raw": "",
+      "issueddate_raw": "2026-12-02T09:12:03.000",
       "finaleddate_raw": ""
     },
     {
@@ -1076,7 +1093,7 @@
     },
     {
       "location": "7550 WISCONSIN AVE\nBETHESDA, MD 20814\n(38.98572, -77.09448)",
-      "status": "Open",
+      "status": "Issued",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$31,240",
       "declaredvaluation_num": 31240.0,
@@ -1085,10 +1102,10 @@
       "worktype": "ALTER",
       "description": "Customer Wants To Use ePlans,SPEC SUITES 310, 320 &amp; 330. TENANT IMPROVEMENT INCLUDING: SELECTIVE PARTITION, ELECTRICAL, CEILING, FINISHES, &amp; LIFE SAFETY *** this permit covers a partial-floor interior tenant fit-out on the 3rd floor (SUITE 310)&nbsp;including construction of a new demising partition to separate the incoming tenant�s premises from the remaining floor area. Work also includes selective modifications to interior partitions, electrical systems, ceilings and life safety systems. The remaining vacant space will be subject to a separate permit submission upon identification of a future tenant.&nbsp;***",
       "addeddate": "2026-10-12T11:10:29.000",
-      "issueddate": "",
+      "issueddate": "2026-12-02T10:12:04.000",
       "finaleddate": "",
       "addeddate_raw": "2026-10-12T11:10:29.000",
-      "issueddate_raw": "",
+      "issueddate_raw": "2026-12-02T10:12:04.000",
       "finaleddate_raw": ""
     },
     {
@@ -2963,7 +2980,7 @@
     },
     {
       "location": "18221 FLOWER HILL WAY\nGAITHERSBURG, MD 20879\n(39.15617, -77.16309)",
-      "status": "Issued",
+      "status": "Finaled",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$8,000",
       "declaredvaluation_num": 8000.0,
@@ -2973,10 +2990,10 @@
       "description": "Customer Wants To Use ePlans Interior work only,PROPOSED TENANT IS A SPECIALTY COSMETOLOGY BEAUTY SHOP/WIG FITTING. NO ARCHITECTURAL WORK. SCOPE OF WORK IS LIMITED TO INSTALLATION OF NEW EXHAUST INTAKE VENTILATION &amp; DUCTWORK. NO CHANGE OF USE.",
       "addeddate": "2026-07-23T04:07:57.000",
       "issueddate": "2026-08-24T09:08:02.000",
-      "finaleddate": "",
+      "finaleddate": "2026-12-02T02:12:41.000",
       "addeddate_raw": "2026-07-23T04:07:57.000",
       "issueddate_raw": "2026-08-24T09:08:02.000",
-      "finaleddate_raw": ""
+      "finaleddate_raw": "2026-12-02T02:12:41.000"
     },
     {
       "location": "18310 MONTGOMERY VILLAGE AVE\nMONTGOMERY VILLAGE, MD 20886\n(39.15856, -77.20381)",
@@ -3830,7 +3847,7 @@
     },
     {
       "location": "11550 OLD GEORGETOWN RD\nROCKVILLE, MD 20852\n(39.04882, -77.11803)",
-      "status": "Issued",
+      "status": "Finaled",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$625,000",
       "declaredvaluation_num": 625000.0,
@@ -3840,10 +3857,10 @@
       "description": "Revision ,01 - MINOR REVISION DUE TO FIELD CONDITIONS,Customer Wants To Use ePlansCustomer Wants To Use ePlans,ALTERTIONS TO FLOORS 1,4,5,6. SCOPE TO INCLUDE, BUT NOT LIMITED TO, COMMON AREA, FITNESS ROOM, CO-WORKING SPACE, LEASING OFFICE, CONFERENCE ROOM, ETC...",
       "addeddate": "2026-06-01T11:06:45.000",
       "issueddate": "2026-07-21T11:07:09.000",
-      "finaleddate": "",
+      "finaleddate": "2026-12-02T10:12:10.000",
       "addeddate_raw": "2026-06-01T11:06:45.000",
       "issueddate_raw": "2026-07-21T11:07:09.000",
-      "finaleddate_raw": ""
+      "finaleddate_raw": "2026-12-02T10:12:10.000"
     },
     {
       "location": "4600 EAST WEST HWY\nBETHESDA, MD 20814\n(38.98478, -77.09304)",
@@ -4238,7 +4255,7 @@
     },
     {
       "location": "9600 BLACKWELL RD\nROCKVILLE, MD 20850\n(39.10104, -77.19326)",
-      "status": "Issued",
+      "status": "Finaled",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$405,800",
       "declaredvaluation_num": 405800.0,
@@ -4248,10 +4265,10 @@
       "description": "Customer Wants To Use ePlans,The work consists of new construction for a new medical office tenant. Work will include complete construction of partitions, ceilings and millwork as shown in the plans. The suite shall receive new finishes, new lighting fixtures, new electrical work, and new plumbing. Existing mechanical and life-safety systems shall be modified and new components provided to support the new build-out as required. The multi-tenant corridor construction is to be done under a separate permit",
       "addeddate": "2026-05-13T11:05:45.000",
       "issueddate": "2026-08-24T07:08:26.000",
-      "finaleddate": "",
+      "finaleddate": "2026-12-02T12:12:47.000",
       "addeddate_raw": "2026-05-13T11:05:45.000",
       "issueddate_raw": "2026-08-24T07:08:26.000",
-      "finaleddate_raw": ""
+      "finaleddate_raw": "2026-12-02T12:12:47.000"
     },
     {
       "location": "7501 WISCONSIN AVE\nBETHESDA, MD 20814\n(38.98516, -77.09434)",
@@ -11599,7 +11616,7 @@
     },
     {
       "location": "7100 CONNECTICUT AVE\nCHEVY CHASE, MD 20815\n(38.98144, -77.07878)",
-      "status": "Open",
+      "status": "Issued",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$1,049,000",
       "declaredvaluation_num": 1049000.0,
@@ -11608,10 +11625,10 @@
       "worktype": "CONSTRUCT SHEETING/SHORING",
       "description": "Customer Wants To Use ePlans,SOE with 2 retaining walls (1-West Wall// Length= 580 LF, Area = 5,105 SF ), Height = 10.38 ft) 2-South Wall//Length = 280 LF, Area = 2,157 SF, Height = 8.49 ft",
       "addeddate": "2025-06-03T04:06:25.000",
-      "issueddate": "",
+      "issueddate": "2026-12-02T11:12:07.000",
       "finaleddate": "",
       "addeddate_raw": "2025-06-03T04:06:25.000",
-      "issueddate_raw": "",
+      "issueddate_raw": "2026-12-02T11:12:07.000",
       "finaleddate_raw": ""
     },
     {
@@ -12109,7 +12126,7 @@
     },
     {
       "location": "8408 GEORGIA AVE\nSILVER SPRING, MD 20910\n(38.99375, -77.02666)",
-      "status": "Issued",
+      "status": "Finaled",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$7,000",
       "declaredvaluation_num": 7000.0,
@@ -12119,10 +12136,10 @@
       "description": "Customer Wants To Use ePlans,no changes, take over business, will only add slat walls and showcases",
       "addeddate": "2025-05-12T11:05:30.000",
       "issueddate": "2026-09-18T09:09:45.000",
-      "finaleddate": "",
+      "finaleddate": "2026-12-02T12:12:22.000",
       "addeddate_raw": "2025-05-12T11:05:30.000",
       "issueddate_raw": "2026-09-18T09:09:45.000",
-      "finaleddate_raw": ""
+      "finaleddate_raw": "2026-12-02T12:12:22.000"
     },
     {
       "location": "6720 OLNEY LAYTONSVILLE RD\nGAITHERSBURG, MD 20882\n(39.2029, -77.13794)",
