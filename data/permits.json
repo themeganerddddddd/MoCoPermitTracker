@@ -1,8 +1,76 @@
 {
-  "last_updated": "2026-12-14T05:39:43.606172+00:00",
+  "last_updated": "2026-12-15T11:59:24.044501+00:00",
   "source_dataset": "i26v-w6bd",
-  "record_count": 3987,
+  "record_count": 3992,
   "permits": [
+    {
+      "location": "5454 WISCONSIN AVE\nCHEVY CHASE, MD 20815\n(38.96285, -77.08677)",
+      "status": "Open",
+      "usecode": "BUSINESS BUILDING",
+      "declaredvaluation": "$322,000",
+      "declaredvaluation_num": 322000.0,
+      "buildingarea": "480 sf",
+      "buildingarea_num": 480.0,
+      "worktype": "ALTER",
+      "description": "Customer Wants To Use ePlans,RENOVATION OF AN EXISTING RETINA CLINIC TENANT, WITH MODIFIED WALLS, DOORS, ELECTRICAL, MECHANICAL AND PLUMBING FOR A MINOR PORTION.",
+      "addeddate": "2026-12-14T11:12:47.000",
+      "issueddate": "",
+      "finaleddate": "",
+      "addeddate_raw": "2026-12-14T11:12:47.000",
+      "issueddate_raw": "",
+      "finaleddate_raw": ""
+    },
+    {
+      "location": "12201 OLD COLUMBIA PIKE\nSILVER SPRING, MD 20904\n(39.05473, -76.97136)",
+      "status": "Open",
+      "usecode": "BUSINESS BUILDING",
+      "declaredvaluation": "$0",
+      "declaredvaluation_num": 0,
+      "buildingarea": "10,150 sf",
+      "buildingarea_num": 10150.0,
+      "worktype": "ALTER",
+      "description": "Customer Wants To Use ePlans  Interior work only,Tenant Improvement for Automotive Service Building",
+      "addeddate": "2026-12-14T02:12:45.000",
+      "issueddate": "",
+      "finaleddate": "",
+      "addeddate_raw": "2026-12-14T02:12:45.000",
+      "issueddate_raw": "",
+      "finaleddate_raw": ""
+    },
+    {
+      "location": "4400 MONTGOMERY AVE\nBETHESDA, MD 20814\n(38.98426, -77.08964)",
+      "status": "Open",
+      "usecode": "BUSINESS BUILDING",
+      "declaredvaluation": "$119,825",
+      "declaredvaluation_num": 119825.0,
+      "buildingarea": "440 sf",
+      "buildingarea_num": 440.0,
+      "worktype": "RESTORE AND / OR REPAIR",
+      "description": "Customer Wants To Use ePlans,Repair selected precast concrete double-Tees",
+      "addeddate": "2026-12-14T02:12:30.000",
+      "issueddate": "",
+      "finaleddate": "",
+      "addeddate_raw": "2026-12-14T02:12:30.000",
+      "issueddate_raw": "",
+      "finaleddate_raw": ""
+    },
+    {
+      "location": "7750 WISCONSIN AVE\nBETHESDA, MD 20814\n(38.98765, -77.09492)",
+      "status": "Open",
+      "usecode": "BUSINESS BUILDING",
+      "declaredvaluation": "$62,743",
+      "declaredvaluation_num": 62743.0,
+      "buildingarea": "4,140 sf",
+      "buildingarea_num": 4140.0,
+      "worktype": "ALTER",
+      "description": "Customer Wants To Use ePlans  Interior work only,INT. DEMO ONLY OF EXISTING CAFE IN PREP FOR NEW FIT-OUT",
+      "addeddate": "2026-12-09T04:12:41.000",
+      "issueddate": "",
+      "finaleddate": "",
+      "addeddate_raw": "2026-12-09T04:12:41.000",
+      "issueddate_raw": "",
+      "finaleddate_raw": ""
+    },
     {
       "location": "9509 KEY WEST AVE\nROCKVILLE, MD 20850\n(39.1075, -77.19836)",
       "status": "Open",
@@ -38,7 +106,7 @@
       "finaleddate_raw": ""
     },
     {
-      "location": "",
+      "location": "6903 ROCKLEDGE DR\nBETHESDA, MD 20817\n(39.02835, -77.14038)",
       "status": "Open",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$3,600",
@@ -46,7 +114,7 @@
       "buildingarea": "432 sf",
       "buildingarea_num": 432.0,
       "worktype": "ALTER",
-      "description": "Customer Wants To Use ePlans  Interior work only,Installation of (9) systems furniture workstations.\nOriginal BUILDING PERMIT NUMBER: COMBUILD - 1167500.",
+      "description": "Customer Wants To Use ePlans Interior work only,Installation of (9) systems furniture workstations. Original BUILDING PERMIT NUMBER: COMBUILD - 1167500.",
       "addeddate": "2026-12-08T01:12:23.000",
       "issueddate": "",
       "finaleddate": "",
@@ -80,7 +148,7 @@
       "buildingarea": "1,754 sf",
       "buildingarea_num": 1754.0,
       "worktype": "ALTER",
-      "description": "Customer Wants To Use ePlans  Interior work only,Interior alteration to existing tenant office space. There is no change of use associated with this work. Scope of work is limited to demolition of millwork, new modified millwork, select new appliances with associated electrical work, & cosmetic upgrades. Scope also includes new systems furniture & associated power. No new partitions are to be built or demolished, all partitions shown are existing to remain. All work is to be completed during normal construction hours. All fire alarm and life safety requirements will be maintained as needed after work is completed.",
+      "description": "Customer Wants To Use ePlans Interior work only,Interior alteration to existing tenant office space. There is no change of use associated with this work. Scope of work is limited to demolition of millwork, new modified millwork, select new appliances with associated electrical work, &amp; cosmetic upgrades. Scope also includes new systems furniture &amp; associated power. No new partitions are to be built or demolished, all partitions shown are existing to remain. All work is to be completed during normal construction hours. All fire alarm and life safety requirements will be maintained as needed after work is completed.",
       "addeddate": "2026-12-07T09:12:15.000",
       "issueddate": "",
       "finaleddate": "",
@@ -107,7 +175,7 @@
     },
     {
       "location": "1 INVENTA PL\nSILVER SPRING, MD 20910",
-      "status": "Open",
+      "status": "Issued",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$9,100",
       "declaredvaluation_num": 9100.0,
@@ -116,10 +184,10 @@
       "worktype": "ALTER",
       "description": "Customer Wants To Use ePlans Interior work only,System furniture permit in reference to A/P 1165766",
       "addeddate": "2026-12-04T03:12:55.000",
-      "issueddate": "",
+      "issueddate": "2026-12-09T09:12:28.000",
       "finaleddate": "",
       "addeddate_raw": "2026-12-04T03:12:55.000",
-      "issueddate_raw": "",
+      "issueddate_raw": "2026-12-09T09:12:28.000",
       "finaleddate_raw": ""
     },
     {
@@ -344,6 +412,23 @@
       "finaleddate_raw": ""
     },
     {
+      "location": "3831 ASPEN HILL RD\nSILVER SPRING, MD 20906\n(39.08146, -77.07746)",
+      "status": "Open",
+      "usecode": "BUSINESS BUILDING",
+      "declaredvaluation": "$82,021",
+      "declaredvaluation_num": 82021.0,
+      "buildingarea": "1,223 sf",
+      "buildingarea_num": 1223.0,
+      "worktype": "ALTER",
+      "description": "Customer Wants To Use ePlans Interior work only,Interior tenant fit out for an H&amp;R Block tax office",
+      "addeddate": "2026-11-20T02:11:54.000",
+      "issueddate": "",
+      "finaleddate": "",
+      "addeddate_raw": "2026-11-20T02:11:54.000",
+      "issueddate_raw": "",
+      "finaleddate_raw": ""
+    },
+    {
       "location": "9707 KEY WEST AVE\nROCKVILLE, MD 20850\n(39.10613, -77.20396)",
       "status": "Open",
       "usecode": "BUSINESS BUILDING",
@@ -352,7 +437,7 @@
       "buildingarea": "16,831 sf",
       "buildingarea_num": 16831.0,
       "worktype": "ALTER",
-      "description": "Customer Wants To Use ePlans,BUILD OUT OF A COMMON CORRIDOR WITHIN A CURRENT WHITEBOX SPACE. INCLUDES MODIFICATIONS TO EXSITING  MECHANICAL & ELECTRICAL SYSTEMS. SUITE # 210- 15,730 SF, COMMON CORRIDOR- 1,101 SF",
+      "description": "Customer Wants To Use ePlans,BUILD OUT OF A COMMON CORRIDOR WITHIN A CURRENT WHITEBOX SPACE. INCLUDES MODIFICATIONS TO EXSITING MECHANICAL &amp; ELECTRICAL SYSTEMS. SUITE # 210- 15,730 SF, COMMON CORRIDOR- 1,101 SF",
       "addeddate": "2026-11-19T11:11:29.000",
       "issueddate": "",
       "finaleddate": "",
@@ -396,7 +481,7 @@
     },
     {
       "location": "7669 NEW HAMPSHIRE AVE\nTAKOMA PARK, MD 20912\n(38.98779, -76.98758)",
-      "status": "Open",
+      "status": "Issued",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$1",
       "declaredvaluation_num": 1.0,
@@ -405,10 +490,10 @@
       "worktype": "ALTER",
       "description": "***HHS Plan Review Only***T&amp;H Liquor Store HT Capital Group Inc. c/o Tiffany Kaur",
       "addeddate": "2026-11-18T10:11:27.000",
-      "issueddate": "",
+      "issueddate": "2026-12-14T11:12:30.000",
       "finaleddate": "",
       "addeddate_raw": "2026-11-18T10:11:27.000",
-      "issueddate_raw": "",
+      "issueddate_raw": "2026-12-14T11:12:30.000",
       "finaleddate_raw": ""
     },
     {
@@ -855,7 +940,7 @@
     },
     {
       "location": "9950 MEDICAL CENTER DR\nROCKVILLE, MD 20850\n(39.09794, -77.20166)",
-      "status": "Open",
+      "status": "Issued",
       "usecode": "BIOSCIENCE",
       "declaredvaluation": "$181,150",
       "declaredvaluation_num": 181150.0,
@@ -864,10 +949,10 @@
       "worktype": "ALTER",
       "description": "Customer Wants To Use ePlans,This project involves the installation of 23 new 120V, 20A electrical circuits, primarily to refeed existing loads from a different source panel. The only new load is heat tracing on compressed air piping (one circuit). No new electrical distribution equipment is provided. No life safety loads are involved.",
       "addeddate": "2026-10-28T09:10:14.000",
-      "issueddate": "",
+      "issueddate": "2026-12-14T11:12:08.000",
       "finaleddate": "",
       "addeddate_raw": "2026-10-28T09:10:14.000",
-      "issueddate_raw": "",
+      "issueddate_raw": "2026-12-14T11:12:08.000",
       "finaleddate_raw": ""
     },
     {
@@ -1161,7 +1246,7 @@
     },
     {
       "location": "12501 PROSPERITY DR\nSILVER SPRING, MD 20904\n(39.05986, -76.96382)",
-      "status": "Open",
+      "status": "Issued",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$65,000",
       "declaredvaluation_num": 65000.0,
@@ -1170,10 +1255,10 @@
       "worktype": "ALTER",
       "description": "Customer Wants To Use ePlans Interior work only,NEW TENANT FIT-OUT FOR A DOCTOR OFFICE",
       "addeddate": "2026-10-15T01:10:38.000",
-      "issueddate": "",
+      "issueddate": "2026-12-11T08:12:26.000",
       "finaleddate": "",
       "addeddate_raw": "2026-10-15T01:10:38.000",
-      "issueddate_raw": "",
+      "issueddate_raw": "2026-12-11T08:12:26.000",
       "finaleddate_raw": ""
     },
     {
@@ -1399,7 +1484,7 @@
     },
     {
       "location": "8905 BROOKVILLE RD\nSILVER SPRING, MD 20910\n(39.00165, -77.05337)",
-      "status": "Open",
+      "status": "Issued",
       "usecode": "INDUSTRIAL BUILDING",
       "declaredvaluation": "$40,000",
       "declaredvaluation_num": 40000.0,
@@ -1408,10 +1493,10 @@
       "worktype": "ALTER",
       "description": "Customer Wants To Use ePlans,Tenant fit-out for FASTSIGNS, a sign design and production business, located at 8905 Brookville Road",
       "addeddate": "2026-10-06T02:10:18.000",
-      "issueddate": "",
+      "issueddate": "2026-12-09T02:12:21.000",
       "finaleddate": "",
       "addeddate_raw": "2026-10-06T02:10:18.000",
-      "issueddate_raw": "",
+      "issueddate_raw": "2026-12-09T02:12:21.000",
       "finaleddate_raw": ""
     },
     {
@@ -1491,7 +1576,7 @@
       "buildingarea": "0 sf",
       "buildingarea_num": 0,
       "worktype": "ALTER",
-      "description": "Revision ,1 - Inspector requested plan to show demolition area in dashed lines for final inspection.,Customer Wants To Use ePlansCustomer Wants To Use ePlans,Interior demolition only on 3rd floor Total Square Footage per Sheet A100 = 6,220sf",
+      "description": "Revision ,1 - Inspector requested plan to show demolition area in dashed lines for final inspection.,Customer Wants To Use ePlans Customer Wants To Use ePlans,Interior demolition only on 3rd floor Total Square Footage per Sheet A100 = 6,220sf",
       "addeddate": "2026-09-30T04:09:21.000",
       "issueddate": "2026-10-29T04:10:01.000",
       "finaleddate": "",
@@ -1593,7 +1678,7 @@
       "buildingarea": "2,151 sf",
       "buildingarea_num": 2151.0,
       "worktype": "ALTER",
-      "description": "Customer Wants To Use ePlans Interior work only,INTERIORALTERATIONTHAT IIJCLUDESNEW PARTITION LAYOUT WITHMJ ADDED ACCESSIBLERESTROOM REQUIRINGMODIFICATIONSTO THE EXISTINGMECHANICALAND ELECTRICALAND NEW PLUMBING. NO STRUCTURAL SCOPE OF WORK IS REQUIRED.  Other Applications and Cases: USE AND OCCUPANCY PERMIT APPLICATION# 426260",
+      "description": "Customer Wants To Use ePlans Interior work only,INTERIORALTERATIONTHAT IIJCLUDESNEW PARTITION LAYOUT WITHMJ ADDED ACCESSIBLERESTROOM REQUIRINGMODIFICATIONSTO THE EXISTINGMECHANICALAND ELECTRICALAND NEW PLUMBING. NO STRUCTURAL SCOPE OF WORK IS REQUIRED. Other Applications and Cases: USE AND OCCUPANCY PERMIT APPLICATION# 426260",
       "addeddate": "2026-09-23T07:09:21.000",
       "issueddate": "",
       "finaleddate": "",
@@ -1705,7 +1790,7 @@
     },
     {
       "location": "1 INVENTA PL\nSILVER SPRING, MD 20910",
-      "status": "Open",
+      "status": "Issued",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$365,000",
       "declaredvaluation_num": 365000.0,
@@ -1714,10 +1799,10 @@
       "worktype": "ALTER",
       "description": "Customer Wants To Use ePlans Interior work only,INTERIOR ALTERATION OF SUITE 250. NON STRUCTURAL DEMOLITION, AND NEW GENERAL PLUMBING, ELECTRICAL, AND MECHANICAL WORK.",
       "addeddate": "2026-09-14T12:09:21.000",
-      "issueddate": "",
+      "issueddate": "2026-12-11T02:12:32.000",
       "finaleddate": "",
       "addeddate_raw": "2026-09-14T12:09:21.000",
-      "issueddate_raw": "",
+      "issueddate_raw": "2026-12-11T02:12:32.000",
       "finaleddate_raw": ""
     },
     {
@@ -2732,7 +2817,7 @@
       "buildingarea": "10,222 sf",
       "buildingarea_num": 10222.0,
       "worktype": "COMMERCIAL CHANGE OF USE",
-      "description": "Customer Wants To Use ePlans,This project consists of a Commercial Change of Use permit application for the conversion of an existing commercial/flex tenant space to an automotive body repair use.",
+      "description": "Customer Wants To Use ePlans,This project consists of a Commercial Change of Use permit application for the conversion of an existing commercial/flex tenant space to an automotive body repair use.Fire Alarm Revision 12/092026",
       "addeddate": "2026-08-03T11:08:29.000",
       "issueddate": "2026-10-16T08:10:14.000",
       "finaleddate": "",
@@ -2827,7 +2912,7 @@
     },
     {
       "location": "5601 FISHERS LN\nROCKVILLE, MD 20852\n(39.06279, -77.11187)",
-      "status": "Issued",
+      "status": "Finaled",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$141,554",
       "declaredvaluation_num": 141554.0,
@@ -2837,10 +2922,10 @@
       "description": "Customer Wants To Use ePlans,INTERIOR ALTERATION OF EXISTING FULL FLOOR TENANT. TENANT MODIFICATIONS TO INCLUDE DEMOLITION OF EXISTING PARTITIONS; AND CONSTRUCTION OF NEW PARTITIONS AND DOORS. NEW ELECTRICAL WORK TO MODIFY LIGHTING AND POWER TO REFLECT NEW PLAN. ALL ELECTRICAL RUNS ARE TO CONNECT TO EXISTING BUILDING MAIN ELECTRICAL ROOM. EXISTING DUCTWORK TO REMAIN. THERE IS NO STRUCTURAL WORK IN THIS PROJECT. THERE IS NO SYSTEM FURNITURE INSTALLATION IN THIS PROJECT. SPRINKLER, FIRE DETECTION, AND FIRE ALARM WORK WILL BE DONE ON A DESIGN BUILD BASIS BY THE CONTRACTOR HIRED VENDOR. THESE VENDORS WILL OBTAIN THEIR OWN PERMITS BY PRODUCING THEIR OWN CODE CONFORMING DESIGN USING THEIR OWN STAMPED AND SIGNED DRAWINGS.",
       "addeddate": "2026-07-31T11:07:01.000",
       "issueddate": "2026-10-12T10:10:10.000",
-      "finaleddate": "",
+      "finaleddate": "2026-12-11T01:12:45.000",
       "addeddate_raw": "2026-07-31T11:07:01.000",
       "issueddate_raw": "2026-10-12T10:10:10.000",
-      "finaleddate_raw": ""
+      "finaleddate_raw": "2026-12-11T01:12:45.000"
     },
     {
       "location": "12321 MIDDLEBROOK RD\nGERMANTOWN, MD 20874\n(39.17633, -77.25507)",
@@ -4034,7 +4119,7 @@
     },
     {
       "location": "4600 EAST WEST HWY\nBETHESDA, MD 20814\n(38.98478, -77.09304)",
-      "status": "Issued",
+      "status": "Finaled",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$300,000",
       "declaredvaluation_num": 300000.0,
@@ -4044,10 +4129,10 @@
       "description": "Revision 1,1 - Update the permission of the permit. Vantage Construction Corporation,Customer Wants To Use ePlansCustomer Wants To Use ePlans,LEVEL 1 alteration to an existing commercial building lobby. Interior and exterior finish refreshments, localized repairs and decorative upgrades.",
       "addeddate": "2026-06-01T11:06:15.000",
       "issueddate": "2026-08-04T01:08:19.000",
-      "finaleddate": "",
+      "finaleddate": "2026-12-09T03:12:46.000",
       "addeddate_raw": "2026-06-01T11:06:15.000",
       "issueddate_raw": "2026-08-04T01:08:19.000",
-      "finaleddate_raw": ""
+      "finaleddate_raw": "2026-12-09T03:12:46.000"
     },
     {
       "location": "6909 DAMASCUS RD\nGAITHERSBURG, MD 20882\n(39.25418, -77.13964)",
@@ -4952,7 +5037,7 @@
     },
     {
       "location": "18900 EARHART CT\nGAITHERSBURG, MD 20879\n(39.16795, -77.17305)",
-      "status": "Open",
+      "status": "Issued",
       "usecode": "INDUSTRIAL BUILDING",
       "declaredvaluation": "$92,485",
       "declaredvaluation_num": 92485.0,
@@ -4961,10 +5046,10 @@
       "worktype": "ALTER",
       "description": "Customer Wants To Use ePlans, Scope of work: This is for installation of a rooftop photovoltaic (PV) system on a flat or low-slope roof using IronRidge XR or AIRE rail systems. The system will utilize manufacturer-approved flush or tilt mounting configurations with aluminum rails, clamps, and roof attachments secured to the existing structure.",
       "addeddate": "2026-04-16T05:04:29.000",
-      "issueddate": "",
+      "issueddate": "2026-12-09T10:12:35.000",
       "finaleddate": "",
       "addeddate_raw": "2026-04-16T05:04:29.000",
-      "issueddate_raw": "",
+      "issueddate_raw": "2026-12-09T10:12:35.000",
       "finaleddate_raw": ""
     },
     {
@@ -5598,7 +5683,7 @@
     },
     {
       "location": "2431 LINDEN LN\nSILVER SPRING, MD 20910\n(39.00986, -77.05226)",
-      "status": "Issued",
+      "status": "Finaled",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$125,000",
       "declaredvaluation_num": 125000.0,
@@ -5608,10 +5693,10 @@
       "description": "Customer Wants To Use ePlans Interior work only,Non-structural interior alteration of existing demised space for new tenant Fit-Out",
       "addeddate": "2026-03-20T02:03:06.000",
       "issueddate": "2026-06-11T10:06:35.000",
-      "finaleddate": "",
+      "finaleddate": "2026-12-11T01:12:27.000",
       "addeddate_raw": "2026-03-20T02:03:06.000",
       "issueddate_raw": "2026-06-11T10:06:35.000",
-      "finaleddate_raw": ""
+      "finaleddate_raw": "2026-12-11T01:12:27.000"
     },
     {
       "location": "1040 SPRING ST\nSILVER SPRING, MD 20910\n(38.99927, -77.02808)",
@@ -5921,7 +6006,7 @@
     },
     {
       "location": "1 INVENTA PL\nSILVER SPRING, MD 20910",
-      "status": "Issued",
+      "status": "Finaled",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$955,000",
       "declaredvaluation_num": 955000.0,
@@ -5931,10 +6016,10 @@
       "description": "Revision ,01 - REVISION TO PLANS DUE TO REQUEST AND FIELD CONDITIONS,Customer Wants To Use ePlansCustomer Wants To Use ePlans Interior work only,INTERIOR ALTERATION OF THE 9TH FLOOR TO ADD 4 SPEC SUITES AND 1 WHITE BOX. NO STRUCTURAL WORK.",
       "addeddate": "2026-03-09T10:03:23.000",
       "issueddate": "2026-04-09T11:04:41.000",
-      "finaleddate": "",
+      "finaleddate": "2026-12-10T03:12:30.000",
       "addeddate_raw": "2026-03-09T10:03:23.000",
       "issueddate_raw": "2026-04-09T11:04:41.000",
-      "finaleddate_raw": ""
+      "finaleddate_raw": "2026-12-10T03:12:30.000"
     },
     {
       "location": "17831 GEORGIA AVE\nOLNEY, MD 20832\n(39.15015, -77.06641)",
@@ -6091,7 +6176,7 @@
     },
     {
       "location": "5268 NICHOLSON LN\nROCKVILLE, MD 20852",
-      "status": "Issued",
+      "status": "Finaled",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$49,150",
       "declaredvaluation_num": 49150.0,
@@ -6101,10 +6186,10 @@
       "description": "Customer Wants To Use ePlans Interior work only,Interior remodel for existing UPS Store. Use is not changing, no exterior work and no expansion of footprint.",
       "addeddate": "2026-03-03T12:03:47.000",
       "issueddate": "2026-05-28T01:05:53.000",
-      "finaleddate": "",
+      "finaleddate": "2026-12-09T02:12:29.000",
       "addeddate_raw": "2026-03-03T12:03:47.000",
       "issueddate_raw": "2026-05-28T01:05:53.000",
-      "finaleddate_raw": ""
+      "finaleddate_raw": "2026-12-09T02:12:29.000"
     },
     {
       "location": "2425 REEDIE DR\nSILVER SPRING, MD 20902\n(39.03847, -77.05181)",
@@ -25283,23 +25368,6 @@
       "finaleddate_raw": "2023-11-17T01:11:33.000"
     },
     {
-      "location": "20451 SENECA MEADOWS PKWY\nGERMANTOWN, MD 20876\n(39.192795003, -77.256531975)",
-      "status": "Finaled",
-      "usecode": "BIOSCIENCE",
-      "declaredvaluation": "$1,730,000",
-      "declaredvaluation_num": 1730000.0,
-      "buildingarea": "11,270 sf",
-      "buildingarea_num": 11270.0,
-      "worktype": "ALTER",
-      "description": "Customer Wants To Use ePlans,Interior alterations to existing single tenant lab space, restrooms &amp; office spaces, including new ceilings, interior finishes, partitions, doors &amp; frames &amp; millwork. Tenant is supplying furniture &amp;, equipment. Work includes plumbing, mechanical &amp; electrical. No structural work.",
-      "addeddate": "2023-07-26T10:07:49.000",
-      "issueddate": "2023-11-07T10:11:44.000",
-      "finaleddate": "2024-02-05T01:02:22.000",
-      "addeddate_raw": "2023-07-26T10:07:49.000",
-      "issueddate_raw": "2023-11-07T10:11:44.000",
-      "finaleddate_raw": "2024-02-05T01:02:22.000"
-    },
-    {
       "location": "7700 WISCONSIN AVE\nBETHESDA, MD 20814\n(38.98679, -77.09474)",
       "status": "Finaled",
       "usecode": "BUSINESS BUILDING",
@@ -25315,6 +25383,23 @@
       "addeddate_raw": "2023-07-26T10:07:49.000",
       "issueddate_raw": "2023-08-03T10:08:55.000",
       "finaleddate_raw": "2023-08-17T07:08:01.000"
+    },
+    {
+      "location": "20451 SENECA MEADOWS PKWY\nGERMANTOWN, MD 20876\n(39.192795003, -77.256531975)",
+      "status": "Finaled",
+      "usecode": "BIOSCIENCE",
+      "declaredvaluation": "$1,730,000",
+      "declaredvaluation_num": 1730000.0,
+      "buildingarea": "11,270 sf",
+      "buildingarea_num": 11270.0,
+      "worktype": "ALTER",
+      "description": "Customer Wants To Use ePlans,Interior alterations to existing single tenant lab space, restrooms &amp; office spaces, including new ceilings, interior finishes, partitions, doors &amp; frames &amp; millwork. Tenant is supplying furniture &amp;, equipment. Work includes plumbing, mechanical &amp; electrical. No structural work.",
+      "addeddate": "2023-07-26T10:07:49.000",
+      "issueddate": "2023-11-07T10:11:44.000",
+      "finaleddate": "2024-02-05T01:02:22.000",
+      "addeddate_raw": "2023-07-26T10:07:49.000",
+      "issueddate_raw": "2023-11-07T10:11:44.000",
+      "finaleddate_raw": "2024-02-05T01:02:22.000"
     },
     {
       "location": "6169 EXECUTIVE BLVD\nROCKVILLE, MD 20852\n(39.049774003, -77.125105996)",
