@@ -1,8 +1,59 @@
 {
-  "last_updated": "2026-12-17T19:44:21.430890+00:00",
+  "last_updated": "2026-12-18T19:44:41.195647+00:00",
   "source_dataset": "i26v-w6bd",
-  "record_count": 4001,
+  "record_count": 4005,
   "permits": [
+    {
+      "location": "15545 NEW HAMPSHIRE AVE\nSILVER SPRING, MD 20905\n(39.11197, -76.99491)",
+      "status": "Open",
+      "usecode": "BUSINESS BUILDING",
+      "declaredvaluation": "$9,000",
+      "declaredvaluation_num": 9000.0,
+      "buildingarea": "273 sf",
+      "buildingarea_num": 273.0,
+      "worktype": "COMMERCIAL CHANGE OF USE",
+      "description": "Customer Wants To Use ePlans,Interior alteration to convert existing office at a home business with 2 pedicure chairs and 2 manicure stations.",
+      "addeddate": "2026-12-17T11:12:52.000",
+      "issueddate": "",
+      "finaleddate": "",
+      "addeddate_raw": "2026-12-17T11:12:52.000",
+      "issueddate_raw": "",
+      "finaleddate_raw": ""
+    },
+    {
+      "location": "4600 EAST WEST HWY\nBETHESDA, MD 20814\n(38.98478, -77.09304)",
+      "status": "Open",
+      "usecode": "BUSINESS BUILDING",
+      "declaredvaluation": "$425,000",
+      "declaredvaluation_num": 425000.0,
+      "buildingarea": "4,050 sf",
+      "buildingarea_num": 4050.0,
+      "worktype": "ALTER",
+      "description": "Customer Wants To Use ePlans  Interior work only,NEW DEMISING WALL, NEW PARTITIONS, ELECTRICAL, PLUMBING WORK, NEW FINISHES AND MODIFICATIONS TO THE EXISTING HVAC SYSTEM. NO STRUCTURAL WORK",
+      "addeddate": "2026-12-17T03:12:15.000",
+      "issueddate": "",
+      "finaleddate": "",
+      "addeddate_raw": "2026-12-17T03:12:15.000",
+      "issueddate_raw": "",
+      "finaleddate_raw": ""
+    },
+    {
+      "location": "3 BETHESDA METRO CENTER CIR\nBETHESDA, MD 20814\n(38.98409, -77.09522)",
+      "status": "Open",
+      "usecode": "BUSINESS BUILDING",
+      "declaredvaluation": "$875,000",
+      "declaredvaluation_num": 875000.0,
+      "buildingarea": "9,760 sf",
+      "buildingarea_num": 9760.0,
+      "worktype": "ALTER",
+      "description": "Customer Wants To Use ePlans,SELECTIVE DEMOLITION OF EXISTING WALLS AND CEILINGS.\nDEMOLITION OF EXISTING LIGHTING AND WALL + FLOOR FINISHES. REMOVAL OF EXISTING EQUIPMENT,\nNEW WORK INCLUDES PARTITIONS, DOORS, FRAMES, HARDWARE, LIGHTING, FLOOR + WALL FINISHES,\nMILLWORK, FIXTURES + EQUIPMENT AT PANTRY.",
+      "addeddate": "2026-12-17T01:12:04.000",
+      "issueddate": "",
+      "finaleddate": "",
+      "addeddate_raw": "2026-12-17T01:12:04.000",
+      "issueddate_raw": "",
+      "finaleddate_raw": ""
+    },
     {
       "location": "15501 FREDERICK RD\nROCKVILLE, MD 20855\n(39.10914, -77.15934)",
       "status": "Open",
@@ -90,7 +141,7 @@
     },
     {
       "location": "11200 ROCKVILLE PIKE\nROCKVILLE, MD 20852\n(39.04104, -77.11056)",
-      "status": "Open",
+      "status": "Issued",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$17,850",
       "declaredvaluation_num": 17850.0,
@@ -99,10 +150,10 @@
       "worktype": "ALTER",
       "description": "Customer Wants To Use ePlans,interior alteration two walls and a door",
       "addeddate": "2026-12-15T12:12:02.000",
-      "issueddate": "",
+      "issueddate": "2026-12-17T03:12:03.000",
       "finaleddate": "",
       "addeddate_raw": "2026-12-15T12:12:02.000",
-      "issueddate_raw": "",
+      "issueddate_raw": "2026-12-17T03:12:03.000",
       "finaleddate_raw": ""
     },
     {
@@ -221,6 +272,23 @@
       "issueddate": "",
       "finaleddate": "",
       "addeddate_raw": "2026-12-09T04:12:41.000",
+      "issueddate_raw": "",
+      "finaleddate_raw": ""
+    },
+    {
+      "location": "16010 INDUSTRIAL DR\nGAITHERSBURG, MD 20877\n(39.11873, -77.1902)",
+      "status": "Open",
+      "usecode": "BUSINESS BUILDING",
+      "declaredvaluation": "$187,800",
+      "declaredvaluation_num": 187800.0,
+      "buildingarea": "5,615 sf",
+      "buildingarea_num": 5615.0,
+      "worktype": "ALTER",
+      "description": "Customer Wants To Use ePlans,INSTALL (180) JINKO JKM595N-72HL4-BDV SOLAR MODULES ON TPO ROOF",
+      "addeddate": "2026-12-09T02:12:31.000",
+      "issueddate": "",
+      "finaleddate": "",
+      "addeddate_raw": "2026-12-09T02:12:31.000",
       "issueddate_raw": "",
       "finaleddate_raw": ""
     },
@@ -1253,7 +1321,7 @@
       "buildingarea": "38,580 sf",
       "buildingarea_num": 38580.0,
       "worktype": "ALTER",
-      "description": "Customer Wants To Use ePlans,THIS PROJECT IS SPLIT INTO DIFFERENT PHASES OF PERMITTED DESIGN DRAWINGS FOR CONSTRUCTION - THIS IS PHASE 4. TENANT FIT-OUT TO INCLUDE DEMOLITION OF EXISTING PARTITIONS; AND CONSTRUCTION OF NEW PARTITIONS, DOORS AND MILLWORK. NEW ELECTRICAL WORK TO MODIFY LIGHTING AND POWER TO REFLECT NEW PLAN. ALL ELECTRICAL RUNS ARE TO CONNECT TO EXISTING BUILDING MAIN ELECTRICAL ROOM. EXISTING DUCTWORK WILL BE MODIFIED TO REFLECT NEW PLAN. NEW MECHANICAL ROOF TOP UNITS WILL BE PROVIDED. STRUCTURAL WORK IS LIMITED TO PROVIDING ADEQUATE SUPPORT OF THE NEW ROOF TOP EQUIPMENT, ALONG WITH SLAB ON GRADE CHAMBERS.",
+      "description": "Customer Wants To Use ePlans, Phase 1B: TENANT FIT-OUT TO INCLUDE DEMOLITION OF EXISTING PARTITIONS; AND CONSTRUCTION OF NEW PARTITIONS, DOORS AND MILLWORK. NEW ELECTRICAL WORK TO MODIFY LIGHTING AND POWER TO REFLECT NEW PLAN. ALL ELECTRICAL RUNS ARE TO CONNECT TO EXISTING BUILDING MAIN ELECTRICAL ROOM. EXISTING DUCTWORK WILL BE MODIFIED TO REFLECT NEW PLAN. NEW MECHANICAL ROOF TOP UNITS WILL BE PROVIDED. STRUCTURAL WORK IS LIMITED TO PROVIDING ADEQUATE SUPPORT OF THE NEW ROOF TOP EQUIPMENT, ALONG WITH SLAB ON GRADE CHAMBERS.",
       "addeddate": "2026-10-20T09:10:20.000",
       "issueddate": "",
       "finaleddate": "",
@@ -1824,19 +1892,19 @@
     },
     {
       "location": "7910 WOODMONT AVE\nBETHESDA, MD 20814\n(38.98931, -77.09629)",
-      "status": "Open",
+      "status": "Issued",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$50,000",
       "declaredvaluation_num": 50000.0,
       "buildingarea": "2,151 sf",
       "buildingarea_num": 2151.0,
       "worktype": "ALTER",
-      "description": "Customer Wants To Use ePlans Interior work only,INTERIORALTERATIONTHAT IIJCLUDESNEW PARTITION LAYOUT WITHMJ ADDED ACCESSIBLERESTROOM REQUIRINGMODIFICATIONSTO THE EXISTINGMECHANICALAND ELECTRICALAND NEW PLUMBING. NO STRUCTURAL SCOPE OF WORK IS REQUIRED. Other Applications and Cases: USE AND OCCUPANCY PERMIT APPLICATION# 426260",
+      "description": "Customer Wants To Use ePlans Interior work only,INTERIORALTERATIONTHAT IIJCLUDESNEW PARTITION LAYOUT WITHMJ ADDED ACCESSIBLERESTROOM REQUIRINGMODIFICATIONSTO THE EXISTINGMECHANICALAND ELECTRICALAND NEW PLUMBING. NO STRUCTURAL SCOPE OF WORK IS REQUIRED. Associated Permits: U&amp;O#426260, Electrical#1178373 (RC 12/17/2026)",
       "addeddate": "2026-09-23T07:09:21.000",
-      "issueddate": "",
+      "issueddate": "2026-12-17T02:12:47.000",
       "finaleddate": "",
       "addeddate_raw": "2026-09-23T07:09:21.000",
-      "issueddate_raw": "",
+      "issueddate_raw": "2026-12-17T02:12:47.000",
       "finaleddate_raw": ""
     },
     {
@@ -2334,7 +2402,7 @@
     },
     {
       "location": "9609 MEDICAL CENTER DR\nROCKVILLE, MD 20850\n(39.10335, -77.19743)",
-      "status": "Issued",
+      "status": "Finaled",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$29,000",
       "declaredvaluation_num": 29000.0,
@@ -2344,10 +2412,10 @@
       "description": "Customer Wants To Use ePlans,INTERIOR ALTERATION OF EXISTING TENANT SUITE. TENANT MODIFICATIONS TO INCLUDE DEMOLITION OF EXISTING PARTITIONS; AND CONSTRUCTION OF NEW PARTITIONS, DOORS, AND MILLWORK. NEW ELECTRICAL WORK TO MODIFY LIGHTING AND POWER TO REFLECT NEW PLAN. ALL ELECTRICAL RUNS ARE TO CONNECT TO EXISTING BUILDING MAIN ELECTRICAL ROOM. EXISTING DUCTWORK WILL BE MODIFIED TO REFLECT NEW PLAN. THERE IS NO STRUCTURAL WORK IN THIS PROJECT. SPRINKLER, FIRE DETECTION, AND FIRE ALARM WORK WILL BE DONE ON A DESIGN BUILD BASIS BY THE CONTRACTOR HIRED VENDOR. THESE VENDORS WILL OBTAIN THEIR OWN PERMITS BY PRODUCING THEIR OWN CODE CONFORMING DESIGN USING THEIR OWN STAMPED AND SIGNED DRAWINGS.",
       "addeddate": "2026-08-28T11:08:47.000",
       "issueddate": "2026-10-28T12:10:12.000",
-      "finaleddate": "",
+      "finaleddate": "2026-12-17T01:12:24.000",
       "addeddate_raw": "2026-08-28T11:08:47.000",
       "issueddate_raw": "2026-10-28T12:10:12.000",
-      "finaleddate_raw": ""
+      "finaleddate_raw": "2026-12-17T01:12:24.000"
     },
     {
       "location": "12125 VEIRS MILL RD\nSILVER SPRING, MD 20902\n(39.05552, -77.08132)",
@@ -5445,7 +5513,7 @@
     },
     {
       "location": "5454 WISCONSIN AVE\nCHEVY CHASE, MD 20815\n(38.96285, -77.08677)",
-      "status": "Issued",
+      "status": "Finaled",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$122,500",
       "declaredvaluation_num": 122500.0,
@@ -5455,10 +5523,10 @@
       "description": "Customer Wants To Use ePlans Interior work only,The work consists of partial renovation-in-place for an existing medical office tenant. New work will include construction of partitions, ceilings and millwork modifications as shown in the plans. The suite shall receive new finishes, and lighting as shown in the plans. Electrical work will be done as required to support the new layout. Existing mechanical and life-safety systems shall be modified and new components provided to support the new build-out as required.",
       "addeddate": "2026-04-07T05:04:04.000",
       "issueddate": "2026-06-16T02:06:01.000",
-      "finaleddate": "",
+      "finaleddate": "2026-12-17T12:12:47.000",
       "addeddate_raw": "2026-04-07T05:04:04.000",
       "issueddate_raw": "2026-06-16T02:06:01.000",
-      "finaleddate_raw": ""
+      "finaleddate_raw": "2026-12-17T12:12:47.000"
     },
     {
       "location": "6720B ROCKLEDGE DR\nROCKVILLE, MD 20817\n(39.02905, -77.13795)",
@@ -5853,7 +5921,7 @@
     },
     {
       "location": "1040 SPRING ST\nSILVER SPRING, MD 20910\n(38.99927, -77.02808)",
-      "status": "Issued",
+      "status": "Finaled",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$443,762",
       "declaredvaluation_num": 443762.0,
@@ -5863,10 +5931,10 @@
       "description": "Customer Wants To Use ePlans,QC Lab Glass Dishwasher Interior alteration. 8101 Wisconsin AVE FL-1 Silver Spring, MD 20910",
       "addeddate": "2026-03-19T02:03:06.000",
       "issueddate": "2026-07-30T12:07:13.000",
-      "finaleddate": "",
+      "finaleddate": "2026-12-17T04:12:21.000",
       "addeddate_raw": "2026-03-19T02:03:06.000",
       "issueddate_raw": "2026-07-30T12:07:13.000",
-      "finaleddate_raw": ""
+      "finaleddate_raw": "2026-12-17T04:12:21.000"
     },
     {
       "location": "4840 WESTERN AVE\nBETHESDA, MD 20816\n(38.95265, -77.09644)",
