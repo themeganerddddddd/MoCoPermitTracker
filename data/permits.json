@@ -1,8 +1,59 @@
 {
-  "last_updated": "2026-12-21T22:37:43.697569+00:00",
+  "last_updated": "2026-12-22T20:50:52.997567+00:00",
   "source_dataset": "i26v-w6bd",
-  "record_count": 4009,
+  "record_count": 4012,
   "permits": [
+    {
+      "location": "9133 ARBUCKLE DR\nGAITHERSBURG, MD 20877\n(39.11882, -77.18833)",
+      "status": "Open",
+      "usecode": "INDUSTRIAL BUILDING",
+      "declaredvaluation": "$1,200",
+      "declaredvaluation_num": 1200.0,
+      "buildingarea": "3 sf",
+      "buildingarea_num": 3.0,
+      "worktype": "ALTER",
+      "description": "Customer Wants To Use ePlans,Infill opening to demise 1-bay from 3-bay unit for new U&O. No change of use or MEP/structural work.",
+      "addeddate": "2026-12-21T12:12:05.000",
+      "issueddate": "",
+      "finaleddate": "",
+      "addeddate_raw": "2026-12-21T12:12:05.000",
+      "issueddate_raw": "",
+      "finaleddate_raw": ""
+    },
+    {
+      "location": "7750 WISCONSIN AVE\nBETHESDA, MD 20814\n(38.98765, -77.09492)",
+      "status": "Open",
+      "usecode": "BUSINESS BUILDING",
+      "declaredvaluation": "$450,072",
+      "declaredvaluation_num": 450072.0,
+      "buildingarea": "4,140 sf",
+      "buildingarea_num": 4140.0,
+      "worktype": "ALTER",
+      "description": "Customer Wants To Use ePlans  Interior work only,INTERIOR ALTERATION FOR RECONFIGURED STARBUCKS CAF�.  WORK INCLUDES ASSOCIATED ARCHITECTURAL AND FINISH IMPROVEMENTS, AS WELL AS MODIFICATIONS TO LIGHTING, ELECTRICAL, MECHANICAL, FIRE PROTECTION",
+      "addeddate": "2026-12-21T03:12:34.000",
+      "issueddate": "",
+      "finaleddate": "",
+      "addeddate_raw": "2026-12-21T03:12:34.000",
+      "issueddate_raw": "",
+      "finaleddate_raw": ""
+    },
+    {
+      "location": "12040 GLEN RD\nPOTOMAC, MD 20854\n(39.0614, -77.24754)",
+      "status": "Open",
+      "usecode": "BUSINESS BUILDING",
+      "declaredvaluation": "$9,000,000",
+      "declaredvaluation_num": 9000000.0,
+      "buildingarea": "151,406 sf",
+      "buildingarea_num": 151406.0,
+      "worktype": "CONSTRUCT",
+      "description": "Customer Wants To Use ePlans,The project is for a purpose-built pavilion for a video art installation. Building consists of an entrance lobby that leads to a slope, transitioning into the viewing room. The slope is designed to facilitate the sequential viewing of the artwork as an integral component of the artistic experience. A separate accessible entrance to the viewing room is provided to ensure an accessible route for all occupants.",
+      "addeddate": "2026-12-21T03:12:14.000",
+      "issueddate": "",
+      "finaleddate": "",
+      "addeddate_raw": "2026-12-21T03:12:14.000",
+      "issueddate_raw": "",
+      "finaleddate_raw": ""
+    },
     {
       "location": "19851 OBSERVATION DR\nGERMANTOWN, MD 20876\n(39.18139, -77.24516)",
       "status": "Open",
@@ -97,7 +148,7 @@
       "buildingarea": "4,050 sf",
       "buildingarea_num": 4050.0,
       "worktype": "ALTER",
-      "description": "Customer Wants To Use ePlans  Interior work only,NEW DEMISING WALL, NEW PARTITIONS, ELECTRICAL, PLUMBING WORK, NEW FINISHES AND MODIFICATIONS TO THE EXISTING HVAC SYSTEM. NO STRUCTURAL WORK",
+      "description": "Customer Wants To Use ePlans Interior work only,NEW DEMISING WALL, NEW PARTITIONS, ELECTRICAL, PLUMBING WORK, NEW FINISHES AND MODIFICATIONS TO THE EXISTING HVAC SYSTEM. NO STRUCTURAL WORK",
       "addeddate": "2026-12-17T03:12:15.000",
       "issueddate": "",
       "finaleddate": "",
@@ -106,7 +157,7 @@
       "finaleddate_raw": ""
     },
     {
-      "location": "3 BETHESDA METRO CENTER CIR\nBETHESDA, MD 20814\n(38.98409, -77.09522)",
+      "location": "3 BETHESDA METRO CTR\nBETHESDA, MD 20814\n(38.98409, -77.09522)",
       "status": "Open",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$875,000",
@@ -114,7 +165,7 @@
       "buildingarea": "9,760 sf",
       "buildingarea_num": 9760.0,
       "worktype": "ALTER",
-      "description": "Customer Wants To Use ePlans,SELECTIVE DEMOLITION OF EXISTING WALLS AND CEILINGS.\nDEMOLITION OF EXISTING LIGHTING AND WALL + FLOOR FINISHES. REMOVAL OF EXISTING EQUIPMENT,\nNEW WORK INCLUDES PARTITIONS, DOORS, FRAMES, HARDWARE, LIGHTING, FLOOR + WALL FINISHES,\nMILLWORK, FIXTURES + EQUIPMENT AT PANTRY.",
+      "description": "Customer Wants To Use ePlans, 5TH FLOOR - SELECTIVE DEMOLITION OF EXISTING WALLS AND CEILINGS. DEMOLITION OF EXISTING LIGHTING AND WALL + FLOOR FINISHES. REMOVAL OF EXISTING EQUIPMENT, NEW WORK INCLUDES PARTITIONS, DOORS, FRAMES, HARDWARE, LIGHTING, FLOOR + WALL FINISHES, MILLWORK, FIXTURES + EQUIPMENT AT PANTRY.",
       "addeddate": "2026-12-17T01:12:04.000",
       "issueddate": "",
       "finaleddate": "",
@@ -396,7 +447,7 @@
     },
     {
       "location": "6903 ROCKLEDGE DR\nBETHESDA, MD 20817\n(39.02835, -77.14038)",
-      "status": "Open",
+      "status": "Issued",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$3,600",
       "declaredvaluation_num": 3600.0,
@@ -405,10 +456,10 @@
       "worktype": "ALTER",
       "description": "Customer Wants To Use ePlans Interior work only,Installation of (9) systems furniture workstations. Original BUILDING PERMIT NUMBER: COMBUILD - 1167500.",
       "addeddate": "2026-12-08T01:12:23.000",
-      "issueddate": "",
+      "issueddate": "2026-12-21T01:12:23.000",
       "finaleddate": "",
       "addeddate_raw": "2026-12-08T01:12:23.000",
-      "issueddate_raw": "",
+      "issueddate_raw": "2026-12-21T01:12:23.000",
       "finaleddate_raw": ""
     },
     {
@@ -791,8 +842,8 @@
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$11,100",
       "declaredvaluation_num": 11100.0,
-      "buildingarea": "81,824 sf",
-      "buildingarea_num": 81824.0,
+      "buildingarea": "0 sf",
+      "buildingarea_num": 0,
       "worktype": "INSTALL",
       "description": "Customer Wants To Use ePlans,Putting up a temporary chain-link fence for construction, Customer would like to use Epans.",
       "addeddate": "2026-11-17T09:11:43.000",
@@ -1161,7 +1212,7 @@
     },
     {
       "location": "8403 COLESVILLE RD\nSILVER SPRING, MD 20910\n(38.99437, -77.03087)",
-      "status": "Open",
+      "status": "Issued",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$408,000",
       "declaredvaluation_num": 408000.0,
@@ -1170,10 +1221,10 @@
       "worktype": "ALTER",
       "description": "Customer Wants To Use ePlans,Flat roof re-cover. Install .060 white TPO over insulation, mechanically fastening to roof using #15 fasteners and barbed plates and heat-welding seams",
       "addeddate": "2026-10-29T04:10:33.000",
-      "issueddate": "",
+      "issueddate": "2026-12-21T11:12:13.000",
       "finaleddate": "",
       "addeddate_raw": "2026-10-29T04:10:33.000",
-      "issueddate_raw": "",
+      "issueddate_raw": "2026-12-21T11:12:13.000",
       "finaleddate_raw": ""
     },
     {
@@ -2164,7 +2215,7 @@
     },
     {
       "location": "19735 GERMANTOWN RD\nGERMANTOWN, MD 20874\n(39.17981, -77.2633)",
-      "status": "Open",
+      "status": "Issued",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$150,000",
       "declaredvaluation_num": 150000.0,
@@ -2173,10 +2224,10 @@
       "worktype": "ALTER",
       "description": "Customer Wants To Use ePlans Interior work only,INTERIOR EXPANSION OF EXISTING MEDICAL OFFICE INTO ADJACENT VACANT SUITE AND RENOVATION OF EXISTING MEDICAL OFFICE. WORK INCLUDES ALL RELATED MECHANICAL, ELECTRICAL, AND PLUMBING WORK. THERE ARE NO STRUCTURAL MODIFICATIONS.",
       "addeddate": "2026-09-09T12:09:49.000",
-      "issueddate": "",
+      "issueddate": "2026-12-21T03:12:53.000",
       "finaleddate": "",
       "addeddate_raw": "2026-09-09T12:09:49.000",
-      "issueddate_raw": "",
+      "issueddate_raw": "2026-12-21T03:12:53.000",
       "finaleddate_raw": ""
     },
     {
@@ -6047,7 +6098,7 @@
       "buildingarea": "479 sf",
       "buildingarea_num": 479.0,
       "worktype": "ALTER",
-      "description": "Customer Wants To Use ePlans Interior work only,Construct interior partitions, new ceiling, and finishes.",
+      "description": "Revision ,1 - Update project cover page to reflect no Fire Alarm Scope of Work,Customer Wants To Use ePlansCustomer Wants To Use ePlans Interior work only,Construct interior partitions, new ceiling, and finishes.",
       "addeddate": "2026-03-17T11:03:45.000",
       "issueddate": "2026-05-11T10:05:27.000",
       "finaleddate": "",
@@ -9099,8 +9150,8 @@
       "finaleddate_raw": "2026-07-13T12:07:33.000"
     },
     {
-      "location": "7718 WOODMONT AVE\nBETHESDA, MD 20814\n(38.98716, -77.09614)",
-      "status": "Issued",
+      "location": "7718 WOODMONT AVE\nBETHESDA, MD 20814\n(38.98712, -77.09616)",
+      "status": "Finaled",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$45,000",
       "declaredvaluation_num": 45000.0,
@@ -9110,10 +9161,10 @@
       "description": "Revision ,1 - Relocate the duct works, washer and dryer.,Customer Wants To Use ePlansRevision ,1 - Revise Architectural plans, Mechanical Plans and Electrical Plans to match with existing condition,Customer Wants To Use ePlansCustomer Wants To Use ePlans Interior work only,Interior renovation to convert existing hair salon to a new nail salon.",
       "addeddate": "2025-11-05T08:11:47.000",
       "issueddate": "2026-02-02T02:02:04.000",
-      "finaleddate": "",
+      "finaleddate": "2026-12-21T11:12:55.000",
       "addeddate_raw": "2025-11-05T08:11:47.000",
       "issueddate_raw": "2026-02-02T02:02:04.000",
-      "finaleddate_raw": ""
+      "finaleddate_raw": "2026-12-21T11:12:55.000"
     },
     {
       "location": "8301 WISCONSIN AVE\nBETHESDA, MD 20814\n(38.99283, -77.09605)",
