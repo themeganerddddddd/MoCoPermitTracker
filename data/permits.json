@@ -1,8 +1,59 @@
 {
-  "last_updated": "2026-12-22T20:50:52.997567+00:00",
+  "last_updated": "2026-12-23T20:40:08.843169+00:00",
   "source_dataset": "i26v-w6bd",
-  "record_count": 4012,
+  "record_count": 4015,
   "permits": [
+    {
+      "location": "24102 GLADE VALLEY TER\nGERMANTOWN, MD 20876",
+      "status": "Open",
+      "usecode": "BUSINESS BUILDING",
+      "declaredvaluation": "$1,000",
+      "declaredvaluation_num": 1000.0,
+      "buildingarea": "145 sf",
+      "buildingarea_num": 145.0,
+      "worktype": "COMMERCIAL CHANGE OF USE",
+      "description": "Customer Wants To Use ePlans,Sales office in model home",
+      "addeddate": "2026-12-22T10:12:20.000",
+      "issueddate": "",
+      "finaleddate": "",
+      "addeddate_raw": "2026-12-22T10:12:20.000",
+      "issueddate_raw": "",
+      "finaleddate_raw": ""
+    },
+    {
+      "location": "9808 MEDICAL CENTER DR\nROCKVILLE, MD 20850\n(39.09649, -77.19749)",
+      "status": "Open",
+      "usecode": "BUSINESS BUILDING",
+      "declaredvaluation": "$255,001",
+      "declaredvaluation_num": 255001.0,
+      "buildingarea": "5,409 sf",
+      "buildingarea_num": 5409.0,
+      "worktype": "ALTER",
+      "description": "Customer Wants To Use ePlans Interior work only,***FAST TRACK*** 4TH FLOOR THIS LEVEL 2 ALTERATION RENOVATION PROJECT CONSISTS OF MINOR ADJUSTMENT OF ENTRY LOBBY WALLS AND UPGRADED FINISHES AND THE EXPANDED BREAK ROOM AND CONFERENCE ROOM IN A PORTION OF THE FOURTH FLOOR TO SUPPORT THE BUSINESS USE OF THIS SPACE. EXISTING CONDITIONS WILL BE UTILIZED IN THE MAJORITY OF THE SPACE.",
+      "addeddate": "2026-12-22T09:12:41.000",
+      "issueddate": "",
+      "finaleddate": "",
+      "addeddate_raw": "2026-12-22T09:12:41.000",
+      "issueddate_raw": "",
+      "finaleddate_raw": ""
+    },
+    {
+      "location": "11160 VIERS MILL RD\nWHEATON, MD 20902\n(39.03753, -77.05335)",
+      "status": "Open",
+      "usecode": "BUSINESS BUILDING",
+      "declaredvaluation": "$1",
+      "declaredvaluation_num": 1.0,
+      "buildingarea": "0 sf",
+      "buildingarea_num": 0,
+      "worktype": "CONSTRUCT",
+      "description": "—",
+      "addeddate": "2026-12-22T03:12:50.000",
+      "issueddate": "",
+      "finaleddate": "",
+      "addeddate_raw": "2026-12-22T03:12:50.000",
+      "issueddate_raw": "",
+      "finaleddate_raw": ""
+    },
     {
       "location": "9133 ARBUCKLE DR\nGAITHERSBURG, MD 20877\n(39.11882, -77.18833)",
       "status": "Open",
@@ -191,7 +242,7 @@
       "finaleddate_raw": ""
     },
     {
-      "location": "",
+      "location": "7960 OLD GEORGETOWN RD\nBETHESDA, MD 20814\n(38.98879, -77.1018)",
       "status": "Open",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$0",
@@ -209,7 +260,7 @@
     },
     {
       "location": "15501 FREDERICK RD\nROCKVILLE, MD 20855\n(39.10914, -77.15934)",
-      "status": "Open",
+      "status": "Stop Work",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$850,000",
       "declaredvaluation_num": 850000.0,
@@ -386,7 +437,7 @@
       "buildingarea": "4,140 sf",
       "buildingarea_num": 4140.0,
       "worktype": "ALTER",
-      "description": "Customer Wants To Use ePlans  Interior work only,INT. DEMO ONLY OF EXISTING CAFE IN PREP FOR NEW FIT-OUT",
+      "description": "Customer Wants To Use ePlans Interior work only,INT. DEMO ONLY OF EXISTING CAFE IN PREP FOR NEW FIT-OUT",
       "addeddate": "2026-12-09T04:12:41.000",
       "issueddate": "",
       "finaleddate": "",
@@ -1338,7 +1389,7 @@
       "buildingarea": "36,306 sf",
       "buildingarea_num": 36306.0,
       "worktype": "ALTER",
-      "description": "Customer Wants To Use ePlans,THIS PROJECT IS SPLIT INTO DIFFERENT PHASES OF PERMITTED DESIGN DRAWINGS FOR CONSTRUCTION. PHASE 1 & 3 (2ND FLOOR) COMBINES INTERIOR ALTERATION WORK FOR THE TENANT FIT-OUT ON THE UPPER LEVEL CONSISTING OF OFFICE SPACE. TENANT FIT-OUT TO INCLUDE DEMOLITION OF EXISTING PARTITIONS; AND CONSTRUCTION OF NEW PARTITIONS, DOORS AND MILLWORK. NEW ELECTRICAL WORK TO MODIFY LIGHTING AND POWER TO REFLECT NEW PLAN. EXISTING DUCTWORK WILL BE MODIFIED TO REFLECT NEW PLAN. NEW MECHANICAL ROOF TOP UNITS WILL BE PROVIDED.\n\nSTRUCTURAL WORK IS LIMITED TO PROVIDING ADEQUATE SUPPORT OF THE NEW ROOF TOP EQUIPMENT AND NEW OPERABLE PARTITIONS.",
+      "description": "Customer Wants To Use ePlans,THIS PROJECT IS SPLIT INTO DIFFERENT PHASES OF PERMITTED DESIGN DRAWINGS FOR CONSTRUCTION. PHASE 1 &amp; 3 (2ND FLOOR) COMBINES INTERIOR ALTERATION WORK FOR THE TENANT FIT-OUT ON THE UPPER LEVEL CONSISTING OF OFFICE SPACE. TENANT FIT-OUT TO INCLUDE DEMOLITION OF EXISTING PARTITIONS; AND CONSTRUCTION OF NEW PARTITIONS, DOORS AND MILLWORK. NEW ELECTRICAL WORK TO MODIFY LIGHTING AND POWER TO REFLECT NEW PLAN. EXISTING DUCTWORK WILL BE MODIFIED TO REFLECT NEW PLAN. NEW MECHANICAL ROOF TOP UNITS WILL BE PROVIDED. STRUCTURAL WORK IS LIMITED TO PROVIDING ADEQUATE SUPPORT OF THE NEW ROOF TOP EQUIPMENT AND NEW OPERABLE PARTITIONS.",
       "addeddate": "2026-10-23T06:10:15.000",
       "issueddate": "",
       "finaleddate": "",
@@ -2147,7 +2198,7 @@
     },
     {
       "location": "9800 MEDICAL CENTER DR\nROCKVILLE, MD 20850\n(39.09623, -77.19735)",
-      "status": "Issued",
+      "status": "Finaled",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$101,310",
       "declaredvaluation_num": 101310.0,
@@ -2157,10 +2208,10 @@
       "description": "Customer Wants To Use ePlans Interior work only,REMOVAL OF EXISTING WORKSTATIONS REPLACED WITH COMPUTER WORK STATIONS, CHAIRS &amp; ACCESSORIES.",
       "addeddate": "2026-09-14T11:09:05.000",
       "issueddate": "2026-11-03T02:11:10.000",
-      "finaleddate": "",
+      "finaleddate": "2026-12-22T02:12:30.000",
       "addeddate_raw": "2026-09-14T11:09:05.000",
       "issueddate_raw": "2026-11-03T02:11:10.000",
-      "finaleddate_raw": ""
+      "finaleddate_raw": "2026-12-22T02:12:30.000"
     },
     {
       "location": "6801 ROCKLEDGE DR\nBETHESDA, MD 20817\n(39.03051, -77.13953)",
@@ -2334,7 +2385,7 @@
     },
     {
       "location": "6777 ROCKLEDGE DR\nBETHESDA, MD 20817\n(39.03134, -77.13711)",
-      "status": "Open",
+      "status": "Issued",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$1,800,000",
       "declaredvaluation_num": 1800000.0,
@@ -2343,10 +2394,10 @@
       "worktype": "ALTER",
       "description": "Customer Wants To Use ePlans Interior work only,Replacing two 400 ton chillers, 3 chilled water pumps and 3 condenser water pumps as well as adding temporary chiller connections to the building infrastructure Per Sheet AG000 the square footage is = 1,527sf",
       "addeddate": "2026-09-02T07:09:50.000",
-      "issueddate": "",
+      "issueddate": "2026-12-22T07:12:08.000",
       "finaleddate": "",
       "addeddate_raw": "2026-09-02T07:09:50.000",
-      "issueddate_raw": "",
+      "issueddate_raw": "2026-12-22T07:12:08.000",
       "finaleddate_raw": ""
     },
     {
@@ -3089,7 +3140,7 @@
       "buildingarea": "2,550 sf",
       "buildingarea_num": 2550.0,
       "worktype": "ALTER",
-      "description": "Customer Wants To Use ePlans Interior work only,NEW TENANT LAYOUT",
+      "description": "Revision ,1 - THE ELECTRICAL CHANGES NEEDED TO BE OCCURRED DURING THE CONSTRUCITON PHASE,Customer Wants To Use ePlansCustomer Wants To Use ePlans Interior work only,NEW TENANT LAYOUT",
       "addeddate": "2026-08-05T02:08:32.000",
       "issueddate": "2026-11-04T03:11:36.000",
       "finaleddate": "",
@@ -3643,7 +3694,7 @@
     },
     {
       "location": "861 GUDE DR\nROCKVILLE, MD 20850\n(39.10035, -77.141)",
-      "status": "Open",
+      "status": "Issued",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$13,320,437",
       "declaredvaluation_num": 13320437.0,
@@ -3652,10 +3703,10 @@
       "worktype": "COMMERCIAL CHANGE OF USE",
       "description": "Customer Wants To Use ePlans,Interior renovation and limited site work to change existing warehouse into MCPS office &amp; Bus Depot",
       "addeddate": "2026-07-21T12:07:15.000",
-      "issueddate": "",
+      "issueddate": "2026-12-22T03:12:37.000",
       "finaleddate": "",
       "addeddate_raw": "2026-07-21T12:07:15.000",
-      "issueddate_raw": "",
+      "issueddate_raw": "2026-12-22T03:12:37.000",
       "finaleddate_raw": ""
     },
     {
@@ -4068,7 +4119,7 @@
     },
     {
       "location": "9800 MEDICAL CENTER DR\nROCKVILLE, MD 20850\n(39.09623, -77.19735)",
-      "status": "Issued",
+      "status": "Finaled",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$101,310",
       "declaredvaluation_num": 101310.0,
@@ -4078,10 +4129,10 @@
       "description": "Customer Wants To Use ePlans,Removal of existing built-in workstations and associated finishes allowing for the installation of new flooring, wall finishes (paint) and accessories. Small areas (6tiles) of ceiling replacement. Associated electrical work to accommodate new freestanding workstations (under separate furniture vendor permitting). No mechanical work, no structural work and no new lighting. No change to building exterior or sitework.",
       "addeddate": "2026-06-17T10:06:48.000",
       "issueddate": "2026-08-04T10:08:01.000",
-      "finaleddate": "",
+      "finaleddate": "2026-12-22T02:12:19.000",
       "addeddate_raw": "2026-06-17T10:06:48.000",
       "issueddate_raw": "2026-08-04T10:08:01.000",
-      "finaleddate_raw": ""
+      "finaleddate_raw": "2026-12-22T02:12:19.000"
     },
     {
       "location": "19142 MONTGOMERY VILLAGE AVE\nMONTGOMERY VILLAGE, MD 20886\n(39.17116, -77.20521)",
@@ -5207,7 +5258,7 @@
     },
     {
       "location": "9800 MEDICAL CENTER DR\nROCKVILLE, MD 20850\n(39.09623, -77.19735)",
-      "status": "Issued",
+      "status": "Finaled",
       "usecode": "BUSINESS BUILDING",
       "declaredvaluation": "$101,310",
       "declaredvaluation_num": 101310.0,
@@ -5217,10 +5268,10 @@
       "description": "Customer Wants To Use ePlans,DEMOLITION OF INTERIOR PART WALLS IN OFFICE AREA FOR NEW WORKSTATIONS AND REFURBISHED FLOORS AND WAL",
       "addeddate": "2026-04-28T01:04:00.000",
       "issueddate": "2026-07-29T08:07:25.000",
-      "finaleddate": "",
+      "finaleddate": "2026-12-22T02:12:39.000",
       "addeddate_raw": "2026-04-28T01:04:00.000",
       "issueddate_raw": "2026-07-29T08:07:25.000",
-      "finaleddate_raw": ""
+      "finaleddate_raw": "2026-12-22T02:12:39.000"
     },
     {
       "location": "18050 GEORGIA AVE\nOLNEY, MD 20832\n(39.15254, -77.06722)",
@@ -25708,23 +25759,6 @@
       "finaleddate_raw": "2023-11-17T01:11:33.000"
     },
     {
-      "location": "20451 SENECA MEADOWS PKWY\nGERMANTOWN, MD 20876\n(39.192795003, -77.256531975)",
-      "status": "Finaled",
-      "usecode": "BIOSCIENCE",
-      "declaredvaluation": "$1,730,000",
-      "declaredvaluation_num": 1730000.0,
-      "buildingarea": "11,270 sf",
-      "buildingarea_num": 11270.0,
-      "worktype": "ALTER",
-      "description": "Customer Wants To Use ePlans,Interior alterations to existing single tenant lab space, restrooms &amp; office spaces, including new ceilings, interior finishes, partitions, doors &amp; frames &amp; millwork. Tenant is supplying furniture &amp;, equipment. Work includes plumbing, mechanical &amp; electrical. No structural work.",
-      "addeddate": "2023-07-26T10:07:49.000",
-      "issueddate": "2023-11-07T10:11:44.000",
-      "finaleddate": "2024-02-05T01:02:22.000",
-      "addeddate_raw": "2023-07-26T10:07:49.000",
-      "issueddate_raw": "2023-11-07T10:11:44.000",
-      "finaleddate_raw": "2024-02-05T01:02:22.000"
-    },
-    {
       "location": "7700 WISCONSIN AVE\nBETHESDA, MD 20814\n(38.98679, -77.09474)",
       "status": "Finaled",
       "usecode": "BUSINESS BUILDING",
@@ -25740,6 +25774,23 @@
       "addeddate_raw": "2023-07-26T10:07:49.000",
       "issueddate_raw": "2023-08-03T10:08:55.000",
       "finaleddate_raw": "2023-08-17T07:08:01.000"
+    },
+    {
+      "location": "20451 SENECA MEADOWS PKWY\nGERMANTOWN, MD 20876\n(39.192795003, -77.256531975)",
+      "status": "Finaled",
+      "usecode": "BIOSCIENCE",
+      "declaredvaluation": "$1,730,000",
+      "declaredvaluation_num": 1730000.0,
+      "buildingarea": "11,270 sf",
+      "buildingarea_num": 11270.0,
+      "worktype": "ALTER",
+      "description": "Customer Wants To Use ePlans,Interior alterations to existing single tenant lab space, restrooms &amp; office spaces, including new ceilings, interior finishes, partitions, doors &amp; frames &amp; millwork. Tenant is supplying furniture &amp;, equipment. Work includes plumbing, mechanical &amp; electrical. No structural work.",
+      "addeddate": "2023-07-26T10:07:49.000",
+      "issueddate": "2023-11-07T10:11:44.000",
+      "finaleddate": "2024-02-05T01:02:22.000",
+      "addeddate_raw": "2023-07-26T10:07:49.000",
+      "issueddate_raw": "2023-11-07T10:11:44.000",
+      "finaleddate_raw": "2024-02-05T01:02:22.000"
     },
     {
       "location": "6169 EXECUTIVE BLVD\nROCKVILLE, MD 20852\n(39.049774003, -77.125105996)",
